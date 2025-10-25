@@ -52,17 +52,23 @@ export default function LoginPage() {
     },
   });
 
-  function onSubmit(values: StudentFormValues) {
-    // Call the server action without awaiting it.
-    addStudent(values);
+  async function onSubmit(values: StudentFormValues) {
+    const result = await addStudent(values);
 
-    // Immediately show feedback and redirect.
-    toast({
-      title: 'Registration Successful!',
-      description: "Welcome! You've been successfully registered.",
-    });
-    form.reset();
-    router.push('/dashboard');
+    if (result.success) {
+      toast({
+        title: 'Registration Successful!',
+        description: "Welcome! You've been successfully registered.",
+      });
+      form.reset();
+      router.push('/dashboard');
+    } else {
+      toast({
+        variant: 'destructive',
+        title: 'Registration Failed',
+        description: result.error,
+      });
+    }
   }
 
   return (
@@ -140,8 +146,9 @@ export default function LoginPage() {
                   </FormItem>
                 )}
               />
-              <Button type="submit" className="w-full" size="lg">
-                Register <ArrowRight className="ml-2" />
+              <Button type="submit" className="w-full" size="lg" disabled={form.formState.isSubmitting}>
+                {form.formState.isSubmitting ? 'Registering...' : 'Register'}
+                {!form.formState.isSubmitting && <ArrowRight className="ml-2" />}
               </Button>
             </form>
           </Form>

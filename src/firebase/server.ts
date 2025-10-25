@@ -1,6 +1,7 @@
+'use server';
 
 import { initializeApp, getApps, getApp, type FirebaseApp } from 'firebase/app';
-import { getFirestore, type Firestore }from 'firebase/firestore';
+import { getFirestore, type Firestore, addDoc, collection } from 'firebase/firestore';
 import { getAuth, type Auth } from 'firebase/auth';
 import { firebaseConfig } from './config';
 
@@ -17,4 +18,15 @@ export function initializeFirebaseServer() {
     return getSdks(initializeApp(firebaseConfig));
   }
   return getSdks(getApp());
+}
+
+export async function addStudentDocument(studentData: any) {
+  const { firestore } = initializeFirebaseServer();
+  try {
+    const docRef = await addDoc(collection(firestore, 'students'), studentData);
+    return { success: true, id: docRef.id };
+  } catch (error) {
+    console.error("Error adding document: ", error);
+    return { success: false, error: "Failed to register student." };
+  }
 }
