@@ -25,6 +25,7 @@ export async function addStudentDocument(studentData: any) {
     return { success: true, id: docRef.id };
   } catch (error) {
     console.error("Error adding document: ", error);
+    // It's better to provide a generic error message to the client
     return { success: false, error: "Failed to register student." };
   }
 }
