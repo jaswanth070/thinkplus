@@ -22,7 +22,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative h-[60vh] md:h-[70vh] w-full flex items-center justify-center text-center text-white bg-primary">
+      <section className="relative h-[60vh] md:h-[70vh] w-full flex items-center justify-center text-center text-primary-foreground bg-primary">
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
@@ -33,11 +33,15 @@ export default function Home() {
           />
         )}
         <div className="relative z-10 p-4 max-w-4xl mx-auto">
-          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter mb-4 text-shadow-lg">
-            Unlock Your Full Potential with think+
+          <p className="text-pink-400 font-bold text-lg md:text-xl mb-2">Welcome To</p>
+          <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white">
+            Think Plus Education
           </h1>
-          <p className="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-primary-foreground/90">
-            Master your subjects with our expert-led courses, intensive practice tests, and instant AI-powered doubt resolution.
+          <p className="text-2xl md:text-4xl font-semibold text-pink-400 my-4">
+            CAT, IPMAT, CLAT, and More
+          </p>
+          <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-primary-foreground/90">
+            Crack CAT, IPMAT, CLAT, and other competitive exams the Thinkplus way with specially curated courses that are made by IIM grads for future IIM grads.
           </p>
           <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
             <Link href="/courses">
