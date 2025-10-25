@@ -137,6 +137,13 @@ export const stats = [
   { title: "Average Score", value: "88%", change: "+3% improvement" },
 ];
 
+export const thinkplusStats = [
+    { value: '400+', label: 'Happy Students' },
+    { value: '600 Hrs', label: 'Dedicated Lectures' },
+    { value: '10+ Yrs', label: 'Experienced Faculty' },
+    { value: '47', label: 'IIM Admissions' },
+];
+
 export const performanceData = [
   { month: "Jan", score: 65 },
   { month: "Feb", score: 72 },

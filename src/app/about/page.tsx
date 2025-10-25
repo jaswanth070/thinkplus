@@ -2,8 +2,9 @@ import Image from 'next/image';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent } from '@/components/ui/card';
 import { placeholderImages } from '@/lib/placeholder-images.json';
-import { teamMembers } from '@/lib/data';
+import { teamMembers, thinkplusStats } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
+import { BookOpen, Calendar, MessageSquare, Star, Users, Award } from 'lucide-react';
 
 const aboutHeroImage = placeholderImages.find(p => p.id === 'about-hero');
 const ceoImage = placeholderImages.find(p => p.id === 'about-ceo');
@@ -34,6 +35,13 @@ const timelineData = [
     color: 'bg-purple-600',
   },
 ];
+
+const statIcons: { [key: string]: React.ElementType } = {
+  'Happy Students': Star,
+  'Dedicated Lectures': BookOpen,
+  'Experienced Faculty': Users,
+  'IIM Admissions': Award,
+};
 
 
 export default function AboutUsPage() {
@@ -104,6 +112,30 @@ export default function AboutUsPage() {
           </div>
         </div>
       </section>
+
+      {/* Stats Section */}
+      <section className="py-16 md:py-24 bg-primary text-primary-foreground">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold mb-12">
+            Start your prep the <span className="text-accent">THINKPLUS</span> way
+          </h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            {thinkplusStats.map((stat) => {
+                const Icon = statIcons[stat.label];
+                return (
+                    <div key={stat.label} className="flex flex-col items-center">
+                        <div className="bg-primary-foreground/10 rounded-full p-4 mb-4">
+                            <Icon className="w-10 h-10 text-accent" />
+                        </div>
+                        <p className="text-4xl md:text-5xl font-bold">{stat.value}</p>
+                        <p className="text-muted-foreground">{stat.label}</p>
+                    </div>
+                )
+            })}
+          </div>
+        </div>
+      </section>
+
 
       {/* Timeline Section */}
       <section className="py-16 md:py-24">
