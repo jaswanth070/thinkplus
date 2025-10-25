@@ -3,8 +3,10 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent } from '@/components/ui/card';
 import { placeholderImages } from '@/lib/placeholder-images.json';
 import { teamMembers } from '@/lib/data';
+import { Badge } from '@/components/ui/badge';
 
 const aboutHeroImage = placeholderImages.find(p => p.id === 'about-hero');
+const ceoImage = placeholderImages.find(p => p.id === 'about-ceo');
 
 const timelineData = [
   {
@@ -37,6 +39,33 @@ const timelineData = [
 export default function AboutUsPage() {
   return (
     <div className="bg-background text-foreground">
+      {/* CEO Words Section */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-lg">
+             {ceoImage && (
+                <Image
+                    src={ceoImage.imageUrl}
+                    alt={ceoImage.description}
+                    data-ai-hint={ceoImage.imageHint}
+                    fill
+                    className="object-cover"
+                />
+              )}
+            </div>
+            <div>
+                <Badge variant="secondary" className="mb-4 bg-pink-100 text-pink-700">About</Badge>
+                <h2 className="font-headline text-3xl md:text-4xl font-bold tracking-tight mb-4">In the words of the CEO himself the story behind Thinkplus</h2>
+                <div className="space-y-4 text-muted-foreground">
+                    <p>In the 7 years of training students for India's toughest management entrance tests, a set of questions haunted me every single instance: Why is the success rate meager? Why are we unable to place students in their dream colleges? Is it our inability or that of the students themselves?</p>
+                    <p>We concluded that every student deserves undivided attention and care for this to end. Thinkplus was ideated in Room No -7224 of the hostel block in IIM Udaipur. At Thinkplus, we bring in the right people and technology to meet the unique individual needs of every student.</p>
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Hero Section */}
       <section className="relative h-[50vh] w-full flex items-center justify-center text-center text-white">
         {aboutHeroImage && (

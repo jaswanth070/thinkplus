@@ -13,6 +13,12 @@
       "imageHint": "collaborative learning"
     },
     {
+      "id": "about-ceo",
+      "description": "CEO of Thinkplus giving a lecture to students in a classroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGFzc3Jvb20lMjBsZWN0dXJlfGVufDB8fHx8MTc2MTg3NTQ4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classroom lecture"
+    },
+    {
       "id": "course-cat",
       "description": "Student studying for CAT exam.",
       "imageUrl": "https://images.unsplash.com/photo-1758685848226-eedca8f6bce7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxleGFtJTIwcHJlcGFyYXRpb258ZW58MHx8fHwxNzYxMzI3NTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
