@@ -1,0 +1,75 @@
+/**
+ * @fileoverview Firestore Security Rules for the Student Registration App.
+ *
+ * Core Philosophy:
+ * This ruleset enforces a strict user-ownership model for student profiles,
+ * while allowing public read access to course information.
+ *
+ * Data Structure:
+ * - Student profiles are stored under `/students/{studentId}`.
+ * - Course information is stored under `/courses/{courseId}`.
+ *
+ * Key Security Decisions:
+ * - Students can only create, read, update, and delete their own profiles.
+ * - Courses are publicly readable, but only the application can modify them (not yet implemented).
+ * - No user listing is allowed.
+ *
+ * Denormalization for Authorization:
+ * - Student profiles are secured using path-based ownership (`/students/{studentId}`),
+ *   avoiding the need for extra `get()` calls to determine ownership.
+ *
+ * Structural Segregation:
+ * - Public course information and private student profiles are stored in separate
+ *   top-level collections (`/courses` and `/students`, respectively).
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /**
+     * @description Controls access to student profiles.
+     * @path /students/{studentId}
+     * @allow (create) - A user can create their own profile if request.auth.uid matches {studentId}.
+     * @allow (get, update, delete) - A user can get, update, and delete their own profile if request.auth.uid matches {studentId} and the document exists.
+     * @deny (create) - A user cannot create a profile for another user.
+     * @deny (update) - A user cannot update another user's profile.
+     * @deny (delete) - A user cannot delete another user's profile.
+     * @principle Enforces document ownership for writes and restricts access to a user's own data.
+     */
+    match /students/{studentId} {
+      // Is signed in
+      function isSignedIn() {
+        return request.auth != null;
+      }
+
+      // Verifies that the userId is valid
+      function isOwner(userId) {
+        return request.auth.uid == userId;
+      }
+
+      // Verifies that the user is the existing owner of the resource
+      function isExistingOwner(studentId) {
+          return isSignedIn() && request.auth.uid == studentId && existsAfter(/databases/$(database)/documents/students/$(studentId));
+      }
+
+      allow get: if isOwner(studentId);
+      allow list: if false;
+
+      allow create: if isSignedIn() && isOwner(studentId);
+      allow update: if isExistingOwner(studentId);
+      allow delete: if isExistingOwner(studentId);
+    }
+
+    /**
+     * @description Controls access to course information.  Courses are publicly readable, but writes are not yet secured.
+     * @path /courses/{courseId}
+     * @allow (get, list) - Any user can read course information.
+     * @deny (create, update, delete) - No user can create, update, or delete course information (writes are disabled in this prototype).
+     * @principle Allows public read access but restricts write access.
+     */
+    match /courses/{courseId} {
+      allow get, list: if true;
+      allow create, update, delete: if false;
+    }
+  }
+}

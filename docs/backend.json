@@ -1,0 +1,117 @@
+{
+  "entities": {
+    "Student": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Student",
+      "type": "object",
+      "description": "Represents a student's profile and course enrollment information.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the student entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "The student's full name."
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "The student's phone number."
+        },
+        "email": {
+          "type": "string",
+          "description": "The student's email address.",
+          "format": "email"
+        },
+        "courseId": {
+          "type": "string",
+          "description": "Reference to Course. (Relationship: Student 1:N Course).  This is optional, and will be null if the student has not selected a course."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "phoneNumber",
+        "email"
+      ]
+    },
+    "Course": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Course",
+      "type": "object",
+      "description": "Represents a course offered on the platform.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the course entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the course."
+        },
+        "syllabus": {
+          "type": "string",
+          "description": "A description of the course syllabus."
+        },
+        "instructor": {
+          "type": "string",
+          "description": "The name of the course instructor."
+        },
+        "price": {
+          "type": "number",
+          "description": "The price of the course."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "syllabus",
+        "instructor",
+        "price"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/students/{studentId}",
+        "definition": {
+          "entityName": "Student",
+          "schema": {
+            "$ref": "#/backend/entities/Student"
+          },
+          "description": "Stores student profiles. Path-based ownership allows secure access based on {studentId}.",
+          "params": [
+            {
+              "name": "studentId",
+              "description": "The unique identifier for the student."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/courses/{courseId}",
+        "definition": {
+          "entityName": "Course",
+          "schema": {
+            "$ref": "#/backend/entities/Course"
+          },
+          "description": "Stores course information.",
+          "params": [
+            {
+              "name": "courseId",
+              "description": "The unique identifier for the course."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure is designed to store student and course information. The core principle is Authorization Independence, achieved by avoiding `get()` calls in security rules. Students are stored under the `/students/{studentId}` path, providing path-based ownership. Courses are stored under the `/courses/{courseId}` path. This structure supports secure `list` operations, as security rules can be applied at the collection level without needing to filter based on document data.\n\nThe courses will be stored in a top-level collection. Student data is stored under a dedicated `/students/{studentId}` path, ensuring clear ownership and easy management of access control. The use of specific collections for each entity type allows for simple and robust security rules that are easy to debug. This eliminates the need for complex authorization logic and ensures data integrity.\n"
+  }
+}
