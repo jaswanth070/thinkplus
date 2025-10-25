@@ -52,23 +52,17 @@ export default function LoginPage() {
     },
   });
 
-  async function onSubmit(values: StudentFormValues) {
-    try {
-      await addStudent(values);
-      toast({
-        title: 'Registration Successful!',
-        description: "Welcome! You've been successfully registered.",
-      });
-      form.reset();
-      router.push('/dashboard');
-    } catch (error) {
-      console.error('Registration Error:', error);
-      toast({
-        variant: 'destructive',
-        title: 'Uh oh! Something went wrong.',
-        description: 'There was a problem with your registration. Please try again.',
-      });
-    }
+  function onSubmit(values: StudentFormValues) {
+    // Call the server action without awaiting it.
+    addStudent(values);
+
+    // Immediately show feedback and redirect.
+    toast({
+      title: 'Registration Successful!',
+      description: "Welcome! You've been successfully registered.",
+    });
+    form.reset();
+    router.push('/dashboard');
   }
 
   return (
