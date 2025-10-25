@@ -6,6 +6,34 @@ import { teamMembers } from '@/lib/data';
 
 const aboutHeroImage = placeholderImages.find(p => p.id === 'about-hero');
 
+const timelineData = [
+  {
+    year: '2021',
+    title: 'The Start',
+    description: 'A group of IIM Udaipur students founded Thinkplus Education in their hostel room with a vision to provide quality education to K-12 students. Thinkplus Education was incubated in IIM Udaipur and extensive research was conducted in curating the materials and courses.',
+    color: 'bg-blue-600',
+  },
+  {
+    year: '2022',
+    title: 'Offline Centre',
+    description: 'In 2022, Thinkplus Education started its first offline centre in Vizag to provide digital training and offline experience for the students. Thinkplus also fine tuned the materials learning from the experience.',
+    color: 'bg-indigo-600',
+  },
+  {
+    year: '2023',
+    title: 'Taste of Success',
+    description: 'Thinkplus\'s efforts bore fruits as our first batch of IPMAT students got 14 IIM calls, and 3 Symbiosis calls.',
+    color: 'bg-pink-600',
+  },
+  {
+    year: '2024',
+    title: 'Expansion',
+    description: 'We started the year with the achievement of our CAT students getting over 70+ IIM calls. Propelled by our achievement, we expanded the infrastructure of our offline centre making us the coaching centre with biggest infrastructure in Vizag.',
+    color: 'bg-purple-600',
+  },
+];
+
+
 export default function AboutUsPage() {
   return (
     <div className="bg-background text-foreground">
@@ -47,6 +75,61 @@ export default function AboutUsPage() {
           </div>
         </div>
       </section>
+
+      {/* Timeline Section */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+            <div className="text-center mb-16">
+                <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Journey</h2>
+                <p className="text-muted-foreground max-w-2xl mx-auto mt-2">
+                    From a hostel room to a leader in education.
+                </p>
+            </div>
+            <div className="relative">
+                <div className="hidden md:block absolute left-1/2 -translate-x-1/2 top-4 bottom-4 w-1 bg-border"></div>
+                {timelineData.map((item, index) => (
+                    <div key={item.year} className={`relative md:flex items-center mb-8 ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+                        <div className="md:w-1/2 md:pr-8 text-center md:text-left">
+                            {index % 2 !== 0 && (
+                                <div className='md:text-right'>
+                                  <h3 className={`font-headline text-2xl font-bold text-primary mb-2`}>{item.title}</h3>
+                                  <p className="text-muted-foreground">{item.description}</p>
+                                </div>
+                            )}
+                             {index % 2 === 0 && (
+                                <>
+                                  <h3 className={`font-headline text-2xl font-bold text-primary mb-2`}>{item.title}</h3>
+                                  <p className="text-muted-foreground">{item.description}</p>
+                                </>
+                            )}
+                        </div>
+                        <div className="relative md:w-auto my-4 md:my-0">
+                           <div className={`z-10 relative w-28 h-28 mx-auto md:mx-0 rounded-full flex items-center justify-center text-white font-bold text-3xl shadow-lg ${item.color}`}>
+                                {item.year}
+                            </div>
+                            <div className="hidden md:block absolute top-1/2 -translate-y-1/2 h-1 w-20 bg-border"
+                                 style={index % 2 === 0 ? { right: '100%' } : { left: '100%' }}>
+                            </div>
+                        </div>
+                        <div className="md:w-1/2 md:pl-8 text-center md:text-left">
+                             {index % 2 === 0 && (
+                                <div className='hidden md:block'>
+                                  <h3 className={`font-headline text-2xl font-bold text-primary mb-2`}>{item.title}</h3>
+                                  <p className="text-muted-foreground">{item.description}</p>
+                                </div>
+                            )}
+                            {index % 2 !== 0 && (
+                                <div className='hidden md:block'>
+                                  <h3 className={`font-headline text-2xl font-bold text-primary mb-2`}>{item.title}</h3>
+                                  <p className="text-muted-foreground">{item.description}</p>
+                                </div>
+                            )}
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </div>
+    </section>
 
       {/* Meet the Team Section */}
       <section className="py-16 md:py-24 bg-card">
