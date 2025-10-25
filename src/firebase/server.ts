@@ -1,5 +1,3 @@
-'use server';
-
 import { initializeApp, getApps, getApp, type FirebaseApp } from 'firebase/app';
 import { getFirestore, type Firestore, addDoc, collection } from 'firebase/firestore';
 import { getAuth, type Auth } from 'firebase/auth';
