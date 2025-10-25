@@ -5,6 +5,10 @@
       "type": "object",
       "description": "Represents a student's profile and course enrollment information.",
       "properties": {
+        "userId": {
+          "type": "string",
+          "description": "The unique identifier for the user, matching the Firebase Auth UID."
+        },
         "name": {
           "type": "string",
           "description": "The student's full name."
@@ -24,6 +28,7 @@
         }
       },
       "required": [
+        "userId",
         "name",
         "phoneNumber",
         "email"
@@ -75,7 +80,7 @@
       "schema": {
         "$ref": "#/entities/Student"
       },
-      "description": "Stores student profiles."
+      "description": "Stores student profiles, using the Firebase Auth UID as the document ID."
     },
     "/courses/{courseId}": {
       "schema": {
