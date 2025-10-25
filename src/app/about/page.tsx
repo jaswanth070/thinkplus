@@ -1,10 +1,10 @@
 import Image from 'next/image';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { placeholderImages } from '@/lib/placeholder-images.json';
 import { teamMembers, thinkplusStats } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
-import { BookOpen, Calendar, MessageSquare, Star, Users, Award } from 'lucide-react';
+import { BookOpen, Calendar, MessageSquare, Star, Users, Award, Users2, Presentation, Cog, Goal } from 'lucide-react';
 
 const aboutHeroImage = placeholderImages.find(p => p.id === 'about-hero');
 const ceoImage = placeholderImages.find(p => p.id === 'about-ceo');
@@ -42,6 +42,29 @@ const statIcons: { [key: string]: React.ElementType } = {
   'Experienced Faculty': Users,
   'IIM Admissions': Award,
 };
+
+const ourValues = [
+    {
+        icon: Users2,
+        title: 'Personalized attention',
+        description: 'At ThinkPlus, we provide personalized attention to each student through weekly one-on-one mentoring sessions, helping them overcome weaknesses and reach their full potential.',
+    },
+    {
+        icon: Presentation,
+        title: 'Innovative teaching method',
+        description: 'At ThinkPlus, we revolutionize teaching with technology-driven classes, online quizzes, and mock tests to enhance student performance and engagement, fostering a dynamic learning environment.',
+    },
+    {
+        icon: Cog,
+        title: 'Focus on fundamentals',
+        description: 'At ThinkPlus, we provide personalized tools, comprehensive study material, and expert guidance to help students deeply understand the fundamental concepts and excel in exams and interviews.',
+    },
+    {
+        icon: Goal,
+        title: 'Outcome-oriented approach',
+        description: 'At ThinkPlus, we empower students with an outcome-oriented approach. Our structured curriculum and weekly one-on-one feedback sessions help students track their progress and ensure constant improvement.',
+    }
+]
 
 
 export default function AboutUsPage() {
@@ -90,6 +113,35 @@ export default function AboutUsPage() {
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto">
             An IIM Grads' Initiative to democratize quality education.
           </p>
+        </div>
+      </section>
+
+      {/* Our Values Section */}
+      <section className="py-16 md:py-24 bg-card">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Our Values</h2>
+            <p className="text-muted-foreground max-w-2xl mx-auto mt-2">
+              Our core principles that guide us in providing the best learning experience.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {ourValues.map((value) => {
+              const Icon = value.icon;
+              return (
+              <Card key={value.title} className="text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <CardHeader>
+                  <div className="mx-auto bg-primary/10 text-primary p-4 rounded-full w-fit mb-4">
+                    <Icon className="w-8 h-8" />
+                  </div>
+                  <CardTitle className="font-headline">{value.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground text-sm">{value.description}</p>
+                </CardContent>
+              </Card>
+            )})}
+          </div>
         </div>
       </section>
 
@@ -224,5 +276,3 @@ export default function AboutUsPage() {
     </div>
   );
 }
-
-    
