@@ -1,10 +1,16 @@
+import { redirect } from "next/navigation";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BarChart, CheckCircle, Target } from "lucide-react";
 import { PerformanceChart } from "@/components/performance-chart";
 import { performanceData, stats } from "@/lib/data";
 import { Separator } from "@/components/ui/separator";
+import { readSession } from "@/lib/auth/session";
 
-export default function DashboardPage() {
+export default async function DashboardPage() {
+  const session = await readSession();
+  if (!session) {
+    redirect('/login');
+  }
   return (
     <div className="container mx-auto px-4 py-10">
       <div className="mb-8">

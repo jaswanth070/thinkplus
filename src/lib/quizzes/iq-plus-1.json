@@ -1,0 +1,42 @@
+{
+  "id": "iq-plus-1",
+  "title": "IQ+ Challenge: Logical Reasoning",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Which number replaces the question mark? 2, 6, 12, 20, ?",
+      "options": ["28", "30", "32", "34"],
+      "answerIndex": 1,
+      "explanation": "+4, +6, +8, +10 ⇒ next is +12? Check: differences increase by 2, but observed series shows +4, +6, +8, so next is +10 ⇒ 30."
+    },
+    {
+      "id": "q2",
+      "text": "Find the odd one out: Circle, Square, Triangle, Cube",
+      "options": ["Circle", "Square", "Triangle", "Cube"],
+      "answerIndex": 3,
+      "explanation": "Cube is 3D; others are 2D."
+    },
+    {
+      "id": "q3",
+      "text": "If all Bloops are Razzies and all Razzies are Lazzies, then all Bloops are Lazzies.",
+      "options": ["True", "False", "Cannot be determined", "Only sometimes true"],
+      "answerIndex": 0,
+      "explanation": "Syllogism: All A⊂B and B⊂C ⇒ A⊂C; True."
+    },
+    {
+      "id": "q4",
+      "text": "Complete the analogy: Book is to Reading as Fork is to ____",
+      "options": ["Writing", "Stirring", "Eating", "Drawing"],
+      "answerIndex": 2,
+      "explanation": "Fork is used for eating."
+    },
+    {
+      "id": "q5",
+      "text": "A clock shows 3:15. What is the angle between the hour and minute hands?",
+      "options": ["82.5°", "90°", "97.5°", "105°"],
+      "answerIndex": 0,
+      "explanation": "At 3:15, minute hand at 90°. Hour hand moved 7.5° past 3. Angle = 90 − 7.5 = 82.5°."
+    }
+  ]
+}

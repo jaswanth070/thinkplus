@@ -113,6 +113,38 @@
       "description": "Portrait of P. Rama Krishna",
       "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzYxMzgxNDY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "professional man"
-    }
+    },
+    {
+      "id": "blog-cat",
+      "description": "Conceptual image about cracking the CAT exam.",
+      "imageUrl": "https://thinkpluseducation.com/uploads/blogs/1719630242_3a4b4c2552e1993198ab.png",
+      "imageHint": "study books exam"
+    },
+    {
+      "id": "blog-ipmat",
+      "description": "Students walking on a campus representing IPMAT journey.",
+      "imageUrl": "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYW1wdXMlMjBzdHVkZW50c3xlbnwwfHx8fDE3NjEzOTAwMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "campus students"
+    },
+    {
+      "id": "blog-drop-year",
+      "description": "Team discussing plans symbolizing a strategic drop year.",
+      "imageUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzYxMzkwMDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business meeting planning"
+    },
+    {
+      "id": "mentors-composite",
+      "description": "Composite grid of Thinkplus mentors with photos and titles.",
+      "imageUrl": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFnZXxlbnwwfHx8fDE3NjEzOTM0Nzd8MA&ixlib=rb-4.1.0&q=80&w=1600",
+      "imageHint": "team collage mentors"
+    },
+    { "id": "mentor-ramakrishna", "description": "Portrait of P. Rama Krishna", "imageUrl": "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" },
+    { "id": "mentor-sriram", "description": "Portrait of M. Sriram", "imageUrl": "https://images.unsplash.com/photo-1603415526960-f7e0328d13df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" },
+    { "id": "mentor-anish", "description": "Portrait of Anish Madeti", "imageUrl": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" },
+    { "id": "mentor-jaya", "description": "Portrait of Jaya Chandra", "imageUrl": "https://images.unsplash.com/photo-1628157588553-5eeea00cf1d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" },
+    { "id": "mentor-siddik", "description": "Portrait of Siddik Kumar", "imageUrl": "https://images.unsplash.com/photo-1581091014542-7e0cdfbb6799?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" },
+    { "id": "mentor-paandu", "description": "Portrait of Paandu", "imageUrl": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" },
+    { "id": "mentor-kiranmai", "description": "Portrait of Betti Kiranmai", "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional woman" },
+    { "id": "mentor-raghu", "description": "Portrait of Raghu Varma", "imageUrl": "https://images.unsplash.com/photo-1547097465-91f9b90c2e88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=512", "imageHint": "professional man" }
   ]
 }

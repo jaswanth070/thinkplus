@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { placeholderImages } from '@/lib/placeholder-images.json';
 import { teamMembers, thinkplusStats } from '@/lib/data';
@@ -77,7 +77,7 @@ export default function AboutUsPage() {
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-lg">
              {ceoImage && (
                 <Image
-                    src={ceoImage.imageUrl}
+                    src="https://i.ibb.co/67vM1bJh/about-img.jpg"
                     alt={ceoImage.description}
                     data-ai-hint={ceoImage.imageHint}
                     fill
@@ -85,6 +85,7 @@ export default function AboutUsPage() {
                 />
               )}
             </div>
+
             <div>
                 <Badge variant="secondary" className="mb-4 bg-pink-100 text-pink-700">About</Badge>
                 <h2 className="font-headline text-3xl md:text-4xl font-bold tracking-tight mb-4">In the words of the CEO himself the story behind Thinkplus</h2>
@@ -244,7 +245,7 @@ export default function AboutUsPage() {
         </div>
     </section>
 
-      {/* Meet the Team Section */}
+      {/* Meet the Mentors Section */}
       <section className="py-16 md:py-24 bg-card">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
@@ -255,20 +256,24 @@ export default function AboutUsPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {teamMembers.map((member) => {
-               const memberImage = placeholderImages.find(p => p.id === member.avatarId);
-               return (
-                <Card key={member.id} className="text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
+              const initials = member.name
+                .split(' ')
+                .map((n) => n.charAt(0))
+                .slice(0, 2)
+                .join('')
+                .toUpperCase();
+              return (
+                <Card key={member.id} className="text-center shadow-lg hover:shadow-xl transition-shadow duration-300 bg-muted border">
                   <CardContent className="p-6">
-                    <Avatar className="w-24 h-24 mx-auto mb-4 border-4 border-primary/10">
-                      {memberImage && <AvatarImage src={memberImage.imageUrl} alt={member.name} />}
-                      <AvatarFallback>{member.name.charAt(0)}</AvatarFallback>
+                    <Avatar className="w-24 h-24 mx-auto mb-4 border-4 border-primary/10 bg-card">
+                      <AvatarFallback className="text-xl font-semibold">{initials}</AvatarFallback>
                     </Avatar>
                     <h3 className="font-headline text-xl font-bold">{member.name}</h3>
                     <p className="text-primary font-semibold">{member.role}</p>
                     <p className="text-muted-foreground text-sm mt-2">{member.bio}</p>
                   </CardContent>
                 </Card>
-               )
+              );
             })}
           </div>
         </div>

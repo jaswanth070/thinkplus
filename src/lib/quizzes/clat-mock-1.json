@@ -1,0 +1,42 @@
+{
+  "id": "clat-mock-1",
+  "title": "CLAT Mock - Legal Reasoning",
+  "durationMinutes": 35,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Principle: A minor's contract is void. Fact: R, aged 16, contracts to buy a bike. Is the contract enforceable?",
+      "options": ["Yes, because R agreed", "Yes, if guardians consent", "No, it is void", "Yes, if price is fair"],
+      "answerIndex": 2,
+      "explanation": "A minor's contract is void; hence, unenforceable."
+    },
+    {
+      "id": "q2",
+      "text": "Principle: A person who causes harm by negligence is liable. Fact: A doctor forgets a surgical tool inside a patient causing injury.",
+      "options": ["No liability", "Liable for negligence", "Only hospital liable", "Patient assumed risk"],
+      "answerIndex": 1,
+      "explanation": "Forgetting a tool is negligent; doctor is liable."
+    },
+    {
+      "id": "q3",
+      "text": "Principle: Theft requires dishonest intention. Fact: B takes A's umbrella by mistake, believing it is his.",
+      "options": ["Theft", "No theft", "Cheating", "Extortion"],
+      "answerIndex": 1,
+      "explanation": "No dishonest intention; not theft."
+    },
+    {
+      "id": "q4",
+      "text": "Principle: Consideration is essential for a valid contract. Fact: A promises to gift B ₹10,000 without asking anything in return.",
+      "options": ["Valid contract", "Void for lack of consideration", "Illegal contract", "Quasi-contract"],
+      "answerIndex": 1,
+      "explanation": "Promise without consideration is void."
+    },
+    {
+      "id": "q5",
+      "text": "Principle: A person is liable for defamation if a false statement harms reputation. Fact: C publishes a false claim damaging D's reputation.",
+      "options": ["Liable for defamation", "Not liable", "Only civilly liable", "Only criminally liable"],
+      "answerIndex": 0,
+      "explanation": "False publication harming reputation is defamation."
+    }
+  ]
+}

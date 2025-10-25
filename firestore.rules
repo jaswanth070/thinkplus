@@ -58,6 +58,12 @@ service cloud.firestore {
       allow create: if isSignedIn() && isOwner(studentId);
       allow update: if isExistingOwner(studentId);
       allow delete: if isExistingOwner(studentId);
+
+      // User enrollments subcollection: /students/{studentId}/enrollments/{courseId}
+      match /enrollments/{courseId} {
+        allow get, list: if isOwner(studentId);
+        allow create, update, delete: if isOwner(studentId);
+      }
     }
 
     /**

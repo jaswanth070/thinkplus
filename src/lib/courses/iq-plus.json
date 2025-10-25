@@ -1,0 +1,28 @@
+{
+  "id": "iq-plus",
+  "title": "IQ+",
+  "category": "Aptitude",
+  "price": "₹4,149",
+  "description": "Looking to give your child an advantage in today's competitive world? Look no further than Thinkplus, a groundbreaking program specifically designed for middle school students. This innovative program focuses on developing crucial skills like Language and Logic during their formative years.Thinkplus goes beyond traditional classroom teaching and curriculum, providing students with a unique learning experience. Through interactive class activities, discussions, quizzes, and stories, students will enhance their problem-solving, decision-making, and reading comprehension abilities. Additionally, the program aims to foster important habits such as reading and comprehension, setting students on a path to become lifelong learners.By enrolling in Thinkplus, your child will embark on a transformative journey, laying the foundation for their future academic success. Don't miss out on this opportunity to equip your child with the essential skills and habits they need to thrive.",
+  "instructor": { "name": "Dr. John Green", "avatarId": "instructor4" },
+  "imageId": "course-iq",
+  "duration": "6 weeks",
+  "level": "All levels",
+  "features": [
+    "Daily practice sets",
+    "Speed-building drills",
+    "Weekly challenges"
+  ],
+  "syllabus": [
+    "Series & Sequences",
+    "Puzzles",
+    "Critical Thinking",
+    "Quant Quickies"
+  ],
+  "roadmap": [
+    { "title": "Logic Foundations", "description": "Stories and activities to build reasoning basics.", "duration": "2 weeks" },
+    { "title": "Skill Drills", "description": "Daily practice and speed-building challenges.", "duration": "2 weeks" },
+    { "title": "Applied Puzzles", "description": "Multi-step puzzles and group activities.", "duration": "1 week" },
+    { "title": "Capstone Challenge", "description": "Weekly challenge and review.", "duration": "1 week" }
+  ]
+}

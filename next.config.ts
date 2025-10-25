@@ -34,6 +34,26 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       }
+      ,
+      {
+        protocol: 'https',
+        hostname: 'i.ibb.co',
+        port: '',
+        pathname: '/**',
+      }
+      ,
+      {
+        protocol: 'https',
+        hostname: 'thinkpluseducation.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.thinkpluseducation.com',
+        port: '',
+        pathname: '/**',
+      }
     ],
   },
 };

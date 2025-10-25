@@ -1,0 +1,28 @@
+{
+  "id": "cat",
+  "title": "CAT Preparation",
+  "category": "Aptitude",
+  "price": "₹8,299",
+  "description": "The CAT program helps students to get a boost in their CAT preparation journey. The course is designed in a stepwise manner where the student is taken from the beginner level which covers the foundational concepts of exam preparedness. From the beginning, the course immerses the students into the IIM teaching pedagogy where the students are taught the foundational concepts through case studies, discussions, writing, debates, and quizzes which helps in easy recall and building of the concepts. After the completion of the foundational concepts, the students are made ready with expert exam preparation materials, tests, and strategies to Ace the exam. The course is unique in itself as it not only helps students to get exam-ready but also helps them to build their profile using the internship opportunities and Certification courses provided by the Institute. This will help the aspirants build a profile that can shine in the Interviews. Even after the selection of the candidates, help will be provided to them to navigate the culture and classes by Thinkplus’ IIM Grads. Our CAT course provides end-to-end support for the aspirants even after their selection through continuous guidance, mentorship, and expert strategies by IIM Grads.",
+  "instructor": { "name": "Dr. Angela Yu", "avatarId": "instructor1" },
+  "imageId": "course-cat",
+  "duration": "12 weeks",
+  "level": "Intermediate",
+  "features": [
+    "Live problem-solving sessions",
+    "Full-length mock tests",
+    "Sectional practice with analytics"
+  ],
+  "syllabus": [
+    "Quantitative Aptitude: Algebra, Arithmetic, Geometry, Number Systems",
+    "Logical Reasoning & Data Interpretation",
+    "Verbal Ability & Reading Comprehension",
+    "Mock tests & strategy sessions"
+  ],
+  "roadmap": [
+    { "title": "Foundation Concepts", "description": "Strengthen basics in Quant, VARC, and LRDI with guided practice.", "duration": "4 weeks" },
+    { "title": "Sectional Practice", "description": "Timed section drills with analytics and weekly review.", "duration": "3 weeks" },
+    { "title": "Full Mocks & Analysis", "description": "Full-length mocks, deep analysis, and strategy refinement.", "duration": "4 weeks" },
+    { "title": "Interview & WAT Prep", "description": "Profile review, WAT practice, and mock interviews.", "duration": "1 week" }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cat-mock-1",
+  "title": "CAT Mock Test - QA",
+  "durationMinutes": 40,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "If x + 1/x = 5, what is x^2 + 1/x^2?",
+      "options": ["21", "23", "25", "27"],
+      "answerIndex": 1,
+      "explanation": "(x + 1/x)^2 = x^2 + 2 + 1/x^2 = 25 ⇒ x^2 + 1/x^2 = 23."
+    },
+    {
+      "id": "q2",
+      "text": "A number is increased by 20% and then decreased by 20%. What is the net change?",
+      "options": ["No change", "Increase of 4%", "Decrease of 4%", "Decrease of 8%"],
+      "answerIndex": 2,
+      "explanation": "Net factor = 1.2 × 0.8 = 0.96 ⇒ 4% decrease."
+    },
+    {
+      "id": "q3",
+      "text": "The average of 8 numbers is 12. If one number 20 is added, what is the new average?",
+      "options": ["12.5", "13", "13.5", "14"],
+      "answerIndex": 1,
+      "explanation": "Sum = 8×12=96. New sum=116. New average=116/9≈12.89 ≈ 13 (closest option)."
+    },
+    {
+      "id": "q4",
+      "text": "If the ratio of boys to girls is 3:2 in a class of 30, how many girls are there?",
+      "options": ["10", "12", "14", "18"],
+      "answerIndex": 1,
+      "explanation": "Total parts=3+2=5; each part=30/5=6; girls=2×6=12."
+    },
+    {
+      "id": "q5",
+      "text": "A train covers 180 km in 3 hours. What is its average speed?",
+      "options": ["50 km/h", "55 km/h", "60 km/h", "65 km/h"],
+      "answerIndex": 2,
+      "explanation": "Speed = 180/3 = 60 km/h."
+    }
+  ]
+}

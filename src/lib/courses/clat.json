@@ -1,0 +1,29 @@
+{
+  "id": "clat",
+  "title": "CLAT Mastery",
+  "category": "Law",
+  "price": "₹7,469",
+  "description": "Thinkplus’ CLAT program aims to assist students in preparing for the CLAT exam and pursuing a career in Law immediately after completing their 12th grade. The program offers a personalized curriculum that enables students to develop a comprehensive understanding of the necessary concepts to excel in the CLAT exam and gain admission to their desired university. Throughout the CLAT prep journey, our team of expert faculty, who possess over 10 years of experience, will provide guidance and support. To commence the journey, students will undergo an assessment test that evaluates their abilities, strengths, and weaknesses. Following this, there will be a series of concept and application-building classes, as well as extensive mock tests and sectional tests designed to replicate the actual CLAT exam experience. These assessments will enable students to gauge their progress and identify areas for improvement. Our CLAT course emphasizes the significance of self-evaluation and self-reflection during mock analysis. Furthermore, we offer think-plus enriched extras that aim to assist students in overcoming their weaknesses and enhancing their performance. Additionally, personalized mentoring sessions are available, providing students with the opportunity to discuss their challenges and receive valuable tips, strategies, and insights for the CLAT exam. Moreover, our CLAT course extends beyond exam preparation. We offer personality and profile-building sessions, a book club, and interactive quizzes to help students reach their maximum potential and achieve their goals. These additional resources aim to develop well-rounded individuals who are not only prepared for the exam but also equipped with the necessary skills for future success in the field of Law.",
+  "instructor": { "name": "Dr. Marie Curie", "avatarId": "instructor3" },
+  "imageId": "course-clat",
+  "duration": "8 weeks",
+  "level": "Intermediate",
+  "features": [
+    "Legal reasoning drills",
+    "Passage-based practice",
+    "Weekly mocks"
+  ],
+  "syllabus": [
+    "English Language",
+    "Current Affairs, including General Knowledge",
+    "Legal Reasoning",
+    "Logical Reasoning",
+    "Quantitative Techniques"
+  ],
+  "roadmap": [
+    { "title": "Diagnostic & Foundation", "description": "Initial assessment and concept build across sections.", "duration": "2 weeks" },
+    { "title": "Passage Practice", "description": "High-frequency passage drills in English, Legal & LR.", "duration": "3 weeks" },
+    { "title": "Mocks & Sectionals", "description": "Weekly full mocks with review and sectional boosters.", "duration": "2 weeks" },
+    { "title": "Revision & Strategy", "description": "Targeted revision and speed-building for exam week.", "duration": "1 week" }
+  ]
+}

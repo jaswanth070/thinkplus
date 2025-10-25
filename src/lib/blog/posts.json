@@ -1,0 +1,59 @@
+[
+  {
+    "id": "post-1",
+    "slug": "cracking-cat-the-complete-guide",
+    "title": "Cracking CAT – The Complete Guide",
+    "date": "2024-07-29",
+    "category": "CAT",
+    "tags": ["CAT", "Strategy", "Preparation"],
+    "author": {
+      "name": "Keerthi Sri Meka",
+      "org": "Ashoka University"
+    },
+    "imageId": "blog-cat",
+    "excerpt": "Want to secure a seat in one of the IIMs or Top B-schools? Here are some tips on how to crack CAT effectively and efficiently.",
+    "content": [
+      "The CAT exam is a test of accuracy, speed, and strategy. In this guide, we cover how to build a solid foundation across QA, VARC, and DILR.",
+      "Start with concept clarity, then build on practice sets and mock tests. Analyze every mock thoroughly to identify patterns and weak areas.",
+      "Finally, develop a strategy for question selection and time management that plays to your strengths."
+    ]
+  },
+  {
+    "id": "post-2",
+    "slug": "beyond-coaching-self-preparation-for-ipmat",
+    "title": "Beyond Coaching: Self Preparation is the next step for IPMAT",
+    "date": "2024-03-24",
+    "category": "IPMAT",
+    "tags": ["IPMAT", "Self-Study", "Routine"],
+    "author": {
+      "name": "Muskan Singh",
+      "org": "IIM Rohtak"
+    },
+    "imageId": "blog-ipmat",
+    "excerpt": "Are coaching centers sufficient to secure admission to your desired college? While coaching helps, self-preparation is the differentiator.",
+    "content": [
+      "IPMAT requires consistent practice. Use a daily plan with small, achievable targets.",
+      "Focus on problem-solving speed and accuracy. Balance between quantitative drills and reading comprehension.",
+      "Peer discussions and past-year papers help cement concepts and reduce surprises on test day."
+    ]
+  },
+  {
+    "id": "post-3",
+    "slug": "why-take-a-drop-year-for-ipmat",
+    "title": "Why You Should Take a Drop Year for IPMAT",
+    "date": "2024-05-25",
+    "category": "IPMAT",
+    "tags": ["IPMAT", "Gap Year", "Mindset"],
+    "author": {
+      "name": "Sanjana Nadella",
+      "org": "IIM Rohtak"
+    },
+    "imageId": "blog-drop-year",
+    "excerpt": "Didn’t get through to your dream college via IPMAT? Don’t worry! A drop year could be your best investment—here’s how to make it count.",
+    "content": [
+      "A planned drop year can transform outcomes. Start by auditing your previous attempt and mapping an improvement plan.",
+      "Use structured timelines for content revision, mocks, and doubt-resolution. Track metrics weekly to stay accountable.",
+      "Mindset matters—balance preparation with breaks and maintain a consistent routine."
+    ]
+  }
+]

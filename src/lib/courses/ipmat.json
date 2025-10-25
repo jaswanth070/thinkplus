@@ -1,0 +1,27 @@
+{
+  "id": "ipmat",
+  "title": "IPMAT Comprehensive",
+  "category": "Aptitude",
+  "price": "₹6,639",
+  "description": "Thinkplus Education offers a unique and personalized course curriculum for IPMAT, aiming to shape well-rounded students with academic rigor and a thirst for knowledge. The course consists of two steps: Exam Preparation and Profile Building.During the Exam Preparation phase, students will start by building a strong foundation of concepts and then move on to comprehensive exam preparation. At Thinplus, we leave no stone unturned in providing students with extensive resources, including 600+ hours of classes, 300+ mock tests, and sectional tests. These resources will help students navigate the exam pattern and analyze their strengths, enabling them to develop effective strategies for the actual exam. Additionally, students will receive personalized mentoring sessions from IIM grads, who will guide them throughout their preparation journey.In the Profile Building phase, our course focuses on developing students' personalities. This is achieved through engaging classroom discussions, interactions, quizzes, presentations, and a book club. These activities provide a platform for students to interact with their peers and develop crucial soft skills such as communication, positive body language, creative thinking, and innovation. These skills are not only essential for the personal interview round but also serve as a differentiating factor in college admissions and future careers.By participating in our IPMAT program, students will not only be well-prepared for the exam but also have the opportunity to develop and showcase important skills that will set them apart in their college admissions and future professional endeavors.",
+  "instructor": { "name": "Prof. Walter Lewin", "avatarId": "instructor2" },
+  "imageId": "course-ipmat",
+  "duration": "10 weeks",
+  "level": "Beginner to Intermediate",
+  "features": [
+    "Concept videos and notes",
+    "Timed quizzes",
+    "Doubt-solving sessions"
+  ],
+  "syllabus": [
+    "Quantitative Ability",
+    "Verbal Ability",
+    "Mock tests & previous year patterns"
+  ],
+  "roadmap": [
+    { "title": "Foundation & Concept Build", "description": "Build core QA and VA skills with notes and concept videos.", "duration": "3 weeks" },
+    { "title": "Sectional Drills", "description": "Timed QA/VA sections, error logs, and feedback.", "duration": "3 weeks" },
+    { "title": "Full Mocks & Analysis", "description": "Simulated exams with detailed analysis and strategy tuning.", "duration": "3 weeks" },
+    { "title": "PI & Profile", "description": "Interview preparation and profile-building activities.", "duration": "1 week" }
+  ]
+}

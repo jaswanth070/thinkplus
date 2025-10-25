@@ -1,0 +1,42 @@
+{
+  "id": "ipmat-mock-1",
+  "title": "IPMAT Rohtak Mock Test",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Find the next term: 3, 8, 15, 24, ?",
+      "options": ["33", "35", "36", "37"],
+      "answerIndex": 0,
+      "explanation": "Differences are 5,7,9,11 ⇒ next = 24+11 = 35; but sequence is n^2+? Actually values are 3,8,15,24 ⇒ +5,+7,+9 ⇒ next +11 = 35 ⇒ Option 35."
+    },
+    {
+      "id": "q2",
+      "text": "If A:B = 2:3 and B:C = 4:5, then A:C = ?",
+      "options": ["8:15", "2:5", "3:5", "4:15"],
+      "answerIndex": 0,
+      "explanation": "A:B=2:3, B:C=4:5. Make B equal: LCM(3,4)=12 ⇒ A=8, B=12 and B=12, C=15 ⇒ A:C=8:15."
+    },
+    {
+      "id": "q3",
+      "text": "A shopkeeper marks a product 25% above cost and gives 20% discount on the marked price. Profit percentage?",
+      "options": ["0%", "2%", "4%", "5%"],
+      "answerIndex": 0,
+      "explanation": "Cost=100, MP=125, SP=125×0.8=100 ⇒ SP equals cost ⇒ 0% profit."
+    },
+    {
+      "id": "q4",
+      "text": "If the simple interest on a sum for 3 years at 8% is ₹2,400, what is the principal?",
+      "options": ["₹8,000", "₹10,000", "₹12,000", "₹15,000"],
+      "answerIndex": 1,
+      "explanation": "SI = PRT/100 ⇒ 2400 = P×8×3/100 ⇒ P = 2400×100/24 = 10,000."
+    },
+    {
+      "id": "q5",
+      "text": "Solve for x: 2x – 3 = 11",
+      "options": ["5", "6", "7", "8"],
+      "answerIndex": 2,
+      "explanation": "2x=14 ⇒ x=7."
+    }
+  ]
+}

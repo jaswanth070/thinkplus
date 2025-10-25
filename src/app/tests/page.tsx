@@ -1,9 +1,16 @@
+import { redirect } from "next/navigation";
+import { readSession } from "@/lib/auth/session";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 import { practiceTests } from "@/lib/data";
 import { ArrowRight, Clock, HelpCircle } from "lucide-react";
 
-export default function TestsPage() {
+export default async function TestsPage() {
+  const session = await readSession();
+  if (!session) {
+    redirect('/login');
+  }
   return (
     <div className="bg-background min-h-full">
       <div className="container mx-auto px-4 py-12 md:py-16">
@@ -33,8 +40,10 @@ export default function TestsPage() {
                 </div>
               </CardContent>
               <CardFooter>
-                <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
-                  Start Test <ArrowRight className="ml-2 h-4 w-4" />
+                <Button asChild className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
+                  <Link href={`/tests/${test.id}`}>
+                    Start Test <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
                 </Button>
               </CardFooter>
             </Card>

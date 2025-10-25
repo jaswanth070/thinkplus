@@ -6,7 +6,8 @@ import {
 } from 'firebase/auth';
 import { setDoc, doc } from 'firebase/firestore';
 import { initializeFirebaseServer } from '@/firebase/server';
-import type { StudentFormValues, SignInFormValues } from './page';
+import type { StudentFormValues, SignInFormValues } from './schema';
+import { createSession } from '@/lib/auth/session';
 
 export async function signUpUser(studentData: StudentFormValues) {
   const { auth, firestore } = initializeFirebaseServer();
@@ -29,8 +30,9 @@ export async function signUpUser(studentData: StudentFormValues) {
     };
 
     await setDoc(doc(firestore, 'students', user.uid), studentProfile);
-
-    return { success: true, id: user.uid };
+  // Create cookie session for the new user
+  await createSession({ userId: user.uid, email, name });
+  return { success: true, id: user.uid };
   } catch (error: any) {
     let errorMessage = 'An unexpected error occurred.';
     if (error.code) {
@@ -67,6 +69,8 @@ export async function signInUser(credentials: SignInFormValues) {
       email,
       password
     );
+    // Create cookie session on successful sign in
+    await createSession({ userId: userCredential.user.uid, email });
     return { success: true, id: userCredential.user.uid };
   } catch (error: any) {
     let errorMessage = 'An unexpected error occurred.';

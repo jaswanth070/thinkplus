@@ -1,0 +1,28 @@
+{
+  "id": "career-counselling",
+  "title": "Career Counselling",
+  "category": "Guidance",
+  "price": "Free",
+  "description": "Are you feeling uncertain about your future career path? Do you need guidance in finding the right fit for your interests and abilities? Thinkplus is here to help! We offer comprehensive career counseling services designed to assist students like you in understanding where your passions and skills align. Our process begins with dedicated sessions with both students and parents, allowing us to gain a deep understanding of your interests and inclinations. From there, we provide personalized mentoring sessions to help you navigate your career roadmap. Our experienced mentors will guide you in identifying the right colleges, courses, and future job opportunities that are available to you.But our support doesn't end there. Thinkplus also connects students with our alumni network, consisting of professionals in various fields and prestigious colleges across India. These alumni mentors will provide invaluable guidance, helping you overcome obstacles and pursue your aspirations.Remember, the counseling session is just the beginning. If you encounter any difficulties during your college journey or career, we will be there to assist you every step of the way. Trust Thinkplus to be your partner in shaping a successful future.",
+  "instructor": { "name": "Dr. Angela Yu", "avatarId": "instructor1" },
+  "imageId": "course-counselling",
+  "duration": "Self-paced",
+  "level": "All levels",
+  "features": [
+    "One-on-one sessions",
+    "Roadmap planning",
+    "Goal tracking"
+  ],
+  "syllabus": [
+    "Aptitude & Interests Assessment",
+    "Career Options Overview",
+    "Goal Setting Workshop",
+    "Action Plan"
+  ],
+  "roadmap": [
+    { "title": "Discovery Session", "description": "Student + parent session to understand interests and strengths.", "duration": "1-2 hrs" },
+    { "title": "Assessment & Analysis", "description": "Aptitude/interest inventory and report walkthrough.", "duration": "1 week" },
+    { "title": "Roadmap Creation", "description": "Course/college mapping and milestone planning.", "duration": "1 week" },
+    { "title": "Follow-ups", "description": "Periodic check-ins and goal tracking.", "duration": "Ongoing" }
+  ]
+}
