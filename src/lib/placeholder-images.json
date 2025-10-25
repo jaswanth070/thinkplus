@@ -7,40 +7,34 @@
       "imageHint": "learning education"
     },
     {
-      "id": "course1",
-      "description": "A student working on a laptop with code on the screen.",
-      "imageUrl": "https://images.unsplash.com/photo-1759884248009-92c5e957708e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9ncmFtbWluZyUyMHN0dWRlbnR8ZW58MHx8fHwxNzYxMzIxNDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "programming student"
+      "id": "course-cat",
+      "description": "Student studying for CAT exam.",
+      "imageUrl": "https://images.unsplash.com/photo-1758685848226-eedca8f6bce7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxleGFtJTIwcHJlcGFyYXRpb258ZW58MHx8fHwxNzYxMzI3NTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "exam preparation"
     },
     {
-      "id": "course2",
-      "description": "A physics blackboard with complex equations.",
-      "imageUrl": "https://images.unsplash.com/photo-1559744339-9ea435c9b2b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwaHlzaWNzJTIwc2NpZW5jZXxlbnwwfHx8fDE3NjEzMjE0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "physics science"
+      "id": "course-ipmat",
+      "description": "Student preparing for IPMAT.",
+      "imageUrl": "https://images.unsplash.com/photo-1581079949186-c0571c28b1ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW5hZ2VtZW50JTIwdGVzdHxlbnwwfHx8fDE3NjEzNjQxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "management test"
     },
     {
-      "id": "course3",
-      "description": "A chemistry lab with beakers and test tubes.",
-      "imageUrl": "https://images.unsplash.com/photo-1617155093730-a8bf47be792d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGVtaXN0cnklMjBsYWJ8ZW58MHx8fHwxNzYxMjI0Mzc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "chemistry lab"
+      "id": "course-clat",
+      "description": "A law book and gavel.",
+      "imageUrl": "https://images.unsplash.com/photo-1690373296758-1a0fad784120?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYXclMjBqdXN0aWNlfGVufDB8fHx8MTc2MTMxNzEyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "law justice"
     },
     {
-      "id": "course4",
-      "description": "A close-up of a book with highlighted text.",
-      "imageUrl": "https://images.unsplash.com/photo-1695121435869-11f4791315b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaXRlcmF0dXJlJTIwYm9va3xlbnwwfHx8fDE3NjEzMjE0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "literature book"
+      "id": "course-iq",
+      "description": "Abstract image representing intelligence and logic.",
+      "imageUrl": "https://images.unsplash.com/photo-1737268421178-870092f8aa2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bG9naWMlMjBwdXp6bGV8ZW58MHx8fHwxNzYxMzY0MTI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logic puzzle"
     },
     {
-      "id": "course5",
-      "description": "A graphic of a stock market chart.",
-      "imageUrl": "https://images.unsplash.com/photo-1632385820055-8370ff5a17a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmaW5hbmNlJTIwZWNvbm9taWNzfGVufDB8fHx8MTc2MTMyMTQ4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "finance economics"
-    },
-    {
-      "id": "course6",
-      "description": "A person painting on a canvas.",
-      "imageUrl": "https://images.unsplash.com/photo-1583429909883-1732d95a081a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnQlMjBoaXN0b3J5fGVufDB8fHx8MTc2MTMyMTQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "art history"
+      "id": "course-counselling",
+      "description": "A person providing guidance to another.",
+      "imageUrl": "https://images.unsplash.com/photo-1758687126445-98edd4b15ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxndWlkYW5jZSUyMHN1cHBvcnR8ZW58MHx8fHwxNzYxMjY3NDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "guidance support"
     },
     {
       "id": "avatar1",
