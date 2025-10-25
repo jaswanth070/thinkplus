@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Bot, BookOpen, BarChart2, Folder, LayoutDashboard, Menu, User, X, TrendingUp, Info } from 'lucide-react';
+import { Bot, BookOpen, BarChart2, Folder, LayoutDashboard, Menu, User, X, TrendingUp, Info, LogIn } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -59,6 +59,12 @@ export function Header() {
         </div>
 
         <div className="flex items-center gap-2">
+           <Button asChild variant="ghost" className="hidden md:flex">
+             <Link href="/login">
+                <LogIn className="mr-2 h-4 w-4" />
+                Login
+              </Link>
+           </Button>
           {/* User Account Dropdown */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
@@ -115,6 +121,18 @@ export function Header() {
                       {link.label}
                     </Link>
                   ))}
+                   <Separator />
+                   <Link
+                      href="/login"
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={cn(
+                        'flex items-center gap-3 rounded-md p-2 text-lg font-medium transition-colors hover:bg-muted',
+                        pathname.startsWith('/login') ? 'bg-muted text-primary' : 'text-muted-foreground'
+                      )}
+                    >
+                      <LogIn className="h-5 w-5" />
+                      Login
+                    </Link>
                 </nav>
               </div>
             </SheetContent>
@@ -123,4 +141,8 @@ export function Header() {
       </div>
     </header>
   );
+}
+
+function Separator() {
+  return <div className="my-2 border-t border-muted" />;
 }
