@@ -9,7 +9,7 @@
     {
       "id": "about-hero",
       "description": "A diverse group of students collaborating in a modern classroom.",
-      "imageUrl": "https://images.unsplash.com/photo-1571260899241-312d1cabc0c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2xsYWJvcmF0aXZlJTIwbGVhcm5pbmd8ZW58MHx8fHwxNzYxMzc1MTA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xsYWJvcmF0aXZlJTIwbGVhcm5pbmd8ZW58MHx8fHwxNzIxNzYwMjM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "collaborative learning"
     },
     {
@@ -81,13 +81,13 @@
     {
       "id": "instructor3",
       "description": "Portrait of Dr. Marie Curie",
-      "imageUrl": "https://images.unsplash.com/photo-1758685734555-a0e7f15ea33f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2llbnRpc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEzMjE0ODd8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758685734555-a0e7f15ea33f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2llbnRpc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEzMjE0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "scientist portrait"
     },
     {
       "id": "instructor4",
       "description": "Portrait of Dr. John Green",
-      "imageUrl": "https://images.unsplash.com/photo-1733231291652-3ad3d1c118a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhdXRob3IlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyOTMxMjl8MA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1733231291652-3ad3d1c118a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhdXRob3IlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyOTMxMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "author portrait"
     },
     {
@@ -99,7 +99,7 @@
     {
       "id": "team2",
       "description": "Portrait of Priya Singh",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTM3NTc4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTM3NTc4Nnww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "professional woman"
     },
     {
