@@ -1,6 +1,7 @@
 'use server';
 
-import { initializeFirebaseServer, addDocumentNonBlocking } from '@/firebase';
+import { initializeFirebaseServer } from '@/firebase/server';
+import { addDocumentNonBlocking } from '@/firebase';
 import { collection } from 'firebase/firestore';
 import type { StudentFormValues } from './page';
 

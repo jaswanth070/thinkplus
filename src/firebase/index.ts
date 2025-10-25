@@ -3,16 +3,7 @@
 import { firebaseConfig } from '@/firebase/config';
 import { initializeApp, getApps, getApp, FirebaseApp } from 'firebase/app';
 import { getAuth, Auth } from 'firebase/auth';
-import { getFirestore, Firestore } from 'firebase/firestore'
-
-// This function is intended for server-side use.
-export function initializeFirebaseServer() {
-  if (!getApps().length) {
-    return getSdks(initializeApp(firebaseConfig));
-  }
-  return getSdks(getApp());
-}
-
+import { getFirestore, Firestore } from 'firebase/firestore';
 
 // IMPORTANT: DO NOT MODIFY THIS FUNCTION
 export function initializeFirebase() {
