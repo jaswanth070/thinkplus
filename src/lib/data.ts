@@ -99,6 +99,31 @@ export const testimonials = [
   },
 ];
 
+export const teamMembers = [
+  {
+    id: 'team-1',
+    name: 'Rahul Sharma',
+    role: 'Founder & Chief Mentor',
+    bio: 'An IIM-A alumnus, Rahul is passionate about making quality education accessible to all. He specializes in Quantitative Aptitude.',
+    avatarId: 'team1',
+  },
+  {
+    id: 'team-2',
+    name: 'Priya Singh',
+    role: 'Co-Founder & Head of Verbal Ability',
+    bio: 'An IIM-B graduate, Priya has a knack for simplifying complex verbal concepts, making learning enjoyable and effective.',
+    avatarId: 'team2',
+  },
+  {
+    id: 'team-3',
+    name: 'Amit Patel',
+    role: 'Head of Legal Studies',
+    bio: 'A graduate of NLSIU, Amit leads the CLAT program with a focus on legal reasoning and critical thinking.',
+    avatarId: 'team3',
+  },
+];
+
+
 export const stats = [
   { title: "Courses Completed", value: "12", change: "+2 this month" },
   { title: "Tests Taken", value: "58", change: "+15% from last month" },

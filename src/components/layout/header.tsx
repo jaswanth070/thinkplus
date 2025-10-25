@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Bot, BookOpen, BarChart2, Folder, LayoutDashboard, Menu, User, X, TrendingUp } from 'lucide-react';
+import { Bot, BookOpen, BarChart2, Folder, LayoutDashboard, Menu, User, X, TrendingUp, Info } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -21,6 +21,7 @@ const navLinks = [
   { href: '/courses', label: 'Courses', icon: BookOpen },
   { href: '/tests', label: 'Practice Tests', icon: BarChart2 },
   { href: '/materials', label: 'Study Material', icon: Folder },
+  { href: '/about', label: 'About Us', icon: Info },
 ];
 
 export function Header() {

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { TrendingUp } from "lucide-react";
 
 const footerLinks = [
+  { name: "About Us", href: "/about" },
   { name: "Courses", href: "/courses" },
   { name: "Practice Tests", href: "/tests" },
   { name: "Study Materials", href: "/materials" },
