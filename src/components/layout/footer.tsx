@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Bot } from "lucide-react";
+import { TrendingUp } from "lucide-react";
 
 const footerLinks = [
   { name: "Courses", href: "/courses" },
@@ -16,8 +16,14 @@ export function Footer() {
       <div className="container mx-auto px-4 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
-            <Bot className="h-6 w-6 text-primary" />
-            <span className="font-headline text-xl font-bold">Think+</span>
+            <div className='flex items-end'>
+              <span className="font-headline text-xl font-bold tracking-tight lowercase relative">
+                think<span className='absolute -top-2 left-[15px]'><TrendingUp className='w-3 h-3 text-pink-500' /></span>+
+              </span>
+            </div>
+            <div className="border-l pl-2 ml-2">
+              <span className="text-xs text-muted-foreground">An IIM Grads' Initiative</span>
+            </div>
           </div>
           <nav className="flex flex-wrap justify-center gap-4 md:gap-6">
             {footerLinks.map((link) => (
@@ -31,7 +37,7 @@ export function Footer() {
             ))}
           </nav>
           <p className="text-sm text-muted-foreground">
-            &copy; {currentYear} Think+. All rights reserved.
+            &copy; {currentYear} think+. All rights reserved.
           </p>
         </div>
       </div>

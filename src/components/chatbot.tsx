@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect, useTransition } from 'react';
-import { Bot, Loader2, MessageSquare, Send, User, X } from 'lucide-react';
+import { Bot, Loader2, MessageSquare, Send, User, X, TrendingUp } from 'lucide-react';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -59,8 +59,12 @@ export function Chatbot() {
       <SheetContent className="w-full max-w-lg flex flex-col p-0">
         <SheetHeader className="p-4 border-b">
           <SheetTitle className="font-headline flex items-center gap-2">
-            <Bot />
-            Think+ Assistant
+            <div className='flex items-end'>
+              <span className="font-headline text-lg font-bold tracking-tight lowercase relative">
+                think<span className='absolute -top-1.5 left-[12px]'><TrendingUp className='w-3 h-3 text-pink-500' /></span>+
+              </span>
+            </div>
+             Assistant
           </SheetTitle>
         </SheetHeader>
         <ScrollArea className="flex-1" ref={scrollAreaRef}>
@@ -73,7 +77,7 @@ export function Chatbot() {
               </Avatar>
               <div className="bg-muted p-3 rounded-lg max-w-xs">
                 <p className="text-sm">
-                  Hello! I'm the Think+ assistant. How can I help you with your studies today?
+                  Hello! I'm the think+ assistant. How can I help you with your studies today?
                 </p>
               </div>
             </div>

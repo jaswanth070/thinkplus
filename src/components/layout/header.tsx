@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Bot, BookOpen, BarChart2, Folder, LayoutDashboard, Menu, User, X } from 'lucide-react';
+import { Bot, BookOpen, BarChart2, Folder, LayoutDashboard, Menu, User, X, TrendingUp } from 'lucide-react';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -32,8 +32,14 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2">
-            <Bot className="h-7 w-7 text-primary" />
-            <span className="font-headline text-2xl font-bold tracking-tight">Think+</span>
+            <div className='flex items-end'>
+              <span className="font-headline text-2xl font-bold tracking-tight lowercase relative">
+                think<span className='absolute -top-2 left-[18px]'><TrendingUp className='w-4 h-4 text-pink-500' /></span>+
+              </span>
+            </div>
+            <div className="border-l pl-2 ml-2">
+              <span className="text-xs text-muted-foreground">An IIM Grads' Initiative</span>
+            </div>
           </Link>
           <nav className="hidden md:flex items-center gap-4">
             {navLinks.map((link) => (
@@ -83,8 +89,11 @@ export function Header() {
               <div className="flex flex-col h-full">
                  <div className="flex items-center justify-between p-4 border-b">
                     <Link href="/" className="flex items-center gap-2" onClick={() => setMobileMenuOpen(false)}>
-                      <Bot className="h-7 w-7 text-primary" />
-                      <span className="font-headline text-2xl font-bold">Think+</span>
+                      <div className='flex items-end'>
+                        <span className="font-headline text-2xl font-bold tracking-tight lowercase relative">
+                          think<span className='absolute -top-2 left-[18px]'><TrendingUp className='w-4 h-4 text-pink-500' /></span>+
+                        </span>
+                      </div>
                     </Link>
                     <Button variant="ghost" size="icon" onClick={() => setMobileMenuOpen(false)}>
                       <X className="h-6 w-6" />

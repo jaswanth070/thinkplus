@@ -6,7 +6,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { Chatbot } from '@/components/chatbot';
 
 export const metadata: Metadata = {
-  title: 'Think+ | Unlock Your Potential',
+  title: "think+ | An IIM Grads' Initiative",
   description: 'Your partner in achieving academic excellence with comprehensive courses, practice tests, and AI-powered doubt clearance.',
   icons: {
     icon: '/favicon.ico',

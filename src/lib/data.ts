@@ -91,13 +91,13 @@ export const testimonials = [
   {
     name: 'Sarah L.',
     title: 'Engineering Student',
-    quote: 'Think+ completely changed how I study. The practice tests are a lifesaver, and the chatbot is surprisingly helpful for late-night questions!',
+    quote: 'think+ completely changed how I study. The practice tests are a lifesaver, and the chatbot is surprisingly helpful for late-night questions!',
     avatar: placeholderImages.find(p => p.id === 'avatar1')?.imageUrl || '',
   },
   {
     name: 'Mike R.',
     title: 'Medical Aspirant',
-    quote: 'The course materials are top-notch and so well-organized. I\'ve seen a significant improvement in my scores since I started using Think+.',
+    quote: 'The course materials are top-notch and so well-organized. I\'ve seen a significant improvement in my scores since I started using think+.',
     avatar: placeholderImages.find(p => p.id === 'avatar2')?.imageUrl || '',
   },
   {
