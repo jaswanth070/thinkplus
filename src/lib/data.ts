@@ -121,6 +121,13 @@ export const teamMembers = [
     bio: 'A graduate of NLSIU, Amit leads the CLAT program with a focus on legal reasoning and critical thinking.',
     avatarId: 'team3',
   },
+  {
+    id: 'team-4',
+    name: 'P. Rama Krishna',
+    role: 'B Tech, MBA (IIM U)',
+    bio: '99.28%ile in CAT*. Expert in Quant.',
+    avatarId: 'team4',
+  }
 ];
 
 

@@ -33,15 +33,15 @@ export default function AboutUsPage() {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="text-center md:text-left">
-              <h2 className="font-headline text-3xl font-bold text-primary mb-4">Our Mission</h2>
+              <h2 className="font-headline text-3xl font-bold text-primary mb-4">Our Vision</h2>
               <p className="text-lg text-muted-foreground">
-                Our mission is to provide accessible, high-quality education and mentorship to every student aspiring for top-tier management and law programs. We believe in nurturing talent and providing the tools for success, regardless of a student's background.
+                At Thinkplus Education, we envision to build a self-sustaining learning eco-system for anyone and everyone.
               </p>
             </div>
             <div className="text-center md:text-left">
-              <h2 className="font-headline text-3xl font-bold text-primary mb-4">Our Vision</h2>
+              <h2 className="font-headline text-3xl font-bold text-primary mb-4">Our Mission</h2>
               <p className="text-lg text-muted-foreground">
-                We envision a world where every deserving candidate has the opportunity to achieve their dreams. Through our innovative teaching methods and personalized guidance, we aim to be the most trusted partner in a student's journey to academic and professional excellence.
+                At Thinkplus Education, we offer specialized courses and personal mentoring to enhance students' aptitude, enabling them to dream, work and achieve.
               </p>
             </div>
           </div>
@@ -54,10 +54,10 @@ export default function AboutUsPage() {
           <div className="text-center mb-12">
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Meet Our Mentors</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto mt-2">
-              Our team of IIM graduates and industry experts is dedicated to your success.
+              Experts in giving the student the best start.
             </p>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {teamMembers.map((member) => {
                const memberImage = placeholderImages.find(p => p.id === member.avatarId);
                return (
