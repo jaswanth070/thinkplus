@@ -125,7 +125,7 @@ export default function AboutUsPage() {
                 return (
                     <div key={stat.label} className="flex flex-col items-center">
                         <div className="bg-primary-foreground/10 rounded-full p-4 mb-4">
-                            <Icon className="w-10 h-10 text-accent" />
+                            {Icon && <Icon className="w-10 h-10 text-accent" />}
                         </div>
                         <p className="text-4xl md:text-5xl font-bold">{stat.value}</p>
                         <p className="text-muted-foreground">{stat.label}</p>
@@ -224,3 +224,5 @@ export default function AboutUsPage() {
     </div>
   );
 }
+
+    
